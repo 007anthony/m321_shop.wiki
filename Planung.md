@@ -11,6 +11,6 @@
 - DELETE / users/{id}
 
 ### Roles
-GET /roles
+- GET /roles
 
 
