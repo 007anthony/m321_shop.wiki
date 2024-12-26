@@ -25,6 +25,7 @@
 - POST /auth/login
 - POST /auth/verify
 - GET /auth/me
+- DELETE /auth/me
 - POST /auth/reset
 
 ### Roles
