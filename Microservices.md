@@ -36,9 +36,9 @@
 # Productmanager
 ## User Stories
 - Ein Besucher kann alle Produkte sehen
-- Ein Besucher kann ein bestimmtes Produkt ansehen
 - Ein Besucher kann alle Produkte nach der Kategorie filtern
 - Ein Besucher kann ein Produkt suchen
+- Ein Besucher kann ein bestimmtes Produkt ansehen
 - Ein Besucher kann sich alle Kategorien auflisten lassen
 - Ein Admin kann ein Produkt erstellen
 - Ein Admin kann ein Produkt bearbeiten
