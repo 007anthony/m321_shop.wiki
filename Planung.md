@@ -44,9 +44,24 @@
 ## ERD
 
 ## Endpoints
-- GET /products?q=<searchTerm>&category=<Category>
+- GET /products?q={searchTerm}&category={Category}
 - GET /products/{id}
 - POST /products
 - PUT /products/{id}
 - DELETE /products/{id}
 - GET /categories
+
+# Warenkorb
+## User Stories
+- Ein User kann ein Produkt in den Warenkorb hinzufügen
+- Ein User kann ein Produkt aus dem Warenkorb entfernen
+- Ein User kann sein ganzen Warenkorb leeren
+- Ein User kann seinen Warenkorb auslesen
+- Ein User kann die Anzahl Elemente in seinem Warenkkorb auslesen
+
+## ERD
+## Endpoints
+- GET /cart/items
+- POST /cart/items
+- DELETE /cart/items/{id}
+- DELETE /cart
