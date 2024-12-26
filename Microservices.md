@@ -71,4 +71,5 @@
 - GET /cart/items
 - POST /cart/items
 - DELETE /cart/items/{id}
+- POST /cart
 - DELETE /cart
