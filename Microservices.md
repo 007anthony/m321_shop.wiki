@@ -68,6 +68,8 @@
 - Ein User kann einen neuen Warenkorb erstellen sofern kein anderer Warenkorb aktiv ist.
 
 ## ERD
+![ERD_Warenkorb](https://github.com/user-attachments/assets/a28ebc51-8730-4db8-9af2-78fddddbdf07)
+
 ## Endpoints
 - GET /cart/items
 - POST /cart/items
