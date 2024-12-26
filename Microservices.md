@@ -41,6 +41,7 @@
 - Ein Besucher kann ein Produkt suchen
 - Ein Besucher kann ein bestimmtes Produkt ansehen
 - Ein Besucher kann sich alle Kategorien auflisten lassen
+- Ein Besucher kann ein Bild laden
 - Ein Admin kann ein Produkt erstellen
 - Ein Admin kann ein Produkt bearbeiten
 - Ein Admin kann ein Produkt löschen
@@ -51,6 +52,7 @@
 ## Endpoints
 - GET /products?q={searchTerm}&category={Category}
 - GET /products/{id}
+- GET /products/picture/{id}
 - POST /admin/products
 - PUT /admin/products/{id}
 - DELETE /admin/products/{id}
