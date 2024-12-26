@@ -64,7 +64,8 @@
 - Ein User kann ein Produkt aus dem Warenkorb entfernen
 - Ein User kann sein ganzen Warenkorb leeren
 - Ein User kann seinen Warenkorb auslesen
-- Ein User kann die Anzahl Elemente in seinem Warenkkorb auslesen
+- Ein User kann die Anzahl Elemente in seinem Warenkorb auslesen
+- Ein User kann einen neuen Warenkorb erstellen sofern kein anderer Warenkorb aktiv ist.
 
 ## ERD
 ## Endpoints
