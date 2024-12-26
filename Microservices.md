@@ -52,7 +52,7 @@
 ## Endpoints
 - GET /products?q={searchTerm}&category={Category}
 - GET /products/{id}
-- GET /products/picture/{id}
+- GET /pictures/{id}
 - POST /admin/products
 - PUT /admin/products/{id}
 - DELETE /admin/products/{id}
