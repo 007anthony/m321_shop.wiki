@@ -6,27 +6,29 @@
 - Ein User kann seine eigenen Daten auslesen
 - Ein User kann sein Passwort zurücksetzen
 - Ein User kann seine Daten editieren
+- Ein User kann alle Rollen auflisten
 - Ein Admin kann alle User auflisten
 - Ein Admin kann einen bestimmten User ansehen
 - Ein Admin kann einen User löschen
 - Ein Admin kann das Passwort eines Users zurücksetzen
-- Ein Admin kann die Rolle eines Users anpassen
+- Ein Admin kann ein User anpassen
 
 ## ERD
 ![ERD_User](https://github.com/user-attachments/assets/08f93454-5cac-40d4-ba7f-a02327dfe84c)
 
 ## Endpoints
 ### Users
-- GET /users
-- GET /users/{id}
-- POST /users
-- PUT /users/{id}
-- DELETE / users/{id}
-- DELETE /users/me
+- GET /admin/users
+- GET /admin/users/{id}
+- DELETE /admin/users/{id}
+- POST /admin/users/{id}/reset
+- PUT /admin/users/{id}
 - POST /auth/login
-- POST /auth/verify
 - GET /auth/me
 - POST /auth/reset
+- POST /users
+- DELETE /users/me
+- PUT /users/me
 
 ### Roles
 - GET /roles
