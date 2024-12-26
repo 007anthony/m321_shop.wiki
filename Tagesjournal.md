@@ -7,3 +7,13 @@ Als ich ein Dockerfile für den Eureka Server einrichten wollte, habe ich zuerst
 
 ## Was werde ich nächstes mal machen?
 Nächstes mal habe ich mir noch vorgenommen eine Planung zu machen, da diese heute leider vergessen gegangen ist. Doch es lohnt sich noch, da ich noch nicht wirklich angefangen hatte. Ebenfalls möchte ich mit den ersten Services beginnen.
+
+# 19.12.2024
+## Was habe ich gemacht?
+Heute habe ich mir überlegt, wie die Microservices aussehen sollten. Dafür habe ich eine neue Seite erstellt. Ich habe damit begonnen User Stories zu definieren. Danach habe zu jedem Microservice ein ERD erstellt. Zum Schluss habe ich noch alle Endpunkte definiert, die ich brauchen werde.
+
+## Wo hatte ich Probleme?
+Ich wollte direkt beginnen mit dem Implementieren. Ich wusste aber nicht ganz womit ich anfangen sollte. Daher bin ich ein Schritt zurückgegangen und habe definiert, was ich eigentlich brauche.
+
+## Was werde ich nächstes mal machen?
+Nächstes mal werde ich die erstellten Issues noch überarbeiten. Jedes Issue wird eine Beschreibung erhalten. Als nächstes werde ich mir noch überlegen wie lange ich für ein Issue brauche und werde so einen Zeitplan erstellen. Dafür werde ich ein Project verwenden.
