@@ -14,7 +14,8 @@
 - Ein Admin kann ein User anpassen
 
 ## ERD
-![ERD_User](https://github.com/user-attachments/assets/92306cc5-cc2d-4272-a9cb-acf030de82f7)
+![ERD_User](https://github.com/user-attachments/assets/2361561b-e66c-46cd-a08a-64d6556f6d2e)
+
 
 ## Endpoints
 ### Users
@@ -45,13 +46,14 @@
 - Ein Admin kann ein Produkt löschen
 
 ## ERD
+![ERD_Produktverwaltung](https://github.com/user-attachments/assets/f3856e00-d32f-40c4-bf34-dae4505b6782)
 
 ## Endpoints
 - GET /products?q={searchTerm}&category={Category}
 - GET /products/{id}
-- POST /products
-- PUT /products/{id}
-- DELETE /products/{id}
+- POST /admin/products
+- PUT /admin/products/{id}
+- DELETE /admin/products/{id}
 - GET /categories
 
 # Warenkorb
