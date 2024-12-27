@@ -17,3 +17,13 @@ Ich wollte direkt beginnen mit dem Implementieren. Ich wusste aber nicht ganz wo
 
 ## Was werde ich nächstes mal machen?
 Nächstes mal werde ich die erstellten Issues noch überarbeiten. Jedes Issue wird eine Beschreibung erhalten. Als nächstes werde ich mir noch überlegen wie lange ich für ein Issue brauche und werde so einen Zeitplan erstellen. Dafür werde ich ein Project verwenden.
+
+# 27.12.2024
+## Was habe ich gemacht?
+Heut habe ich die Dokumentation der Microservices fertig gestellt. Ich habe hier dokumentiert, wie die Microservices aussehen sollten. Zu jedem Issue habe ich noch ein Issue erstellt. Ebenfalls habe ich mit den ersten Issues begonnen. Hier habe ich als aller erstes mit dem Microservice begonnen für das Usermanagement.
+
+## Wo hatte ich Probleme
+Ich habe beim erstellen des ERDs gemerkt, dass meine anfängliche Idee nicht ganz aufgeht. Also habe ich mithilfe von ChatGPT eine neue Idee ausgearbeitet.
+
+## Was werde ich nächstes mal machen?
+Nächstes mal möchte ich mit der Programmierung beginnen mit der Produktverwaltung.
