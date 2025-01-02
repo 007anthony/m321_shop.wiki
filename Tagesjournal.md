@@ -36,4 +36,4 @@ Heute habe ich mich um die Authentisierung gekümmert. Nun ist es möglich über
 Beim erstellen von Security Filter hatte ich viele Probleme. Da ich nicht mehr genau wusste, wie man einen Security Filter erstellt. Ebenfalls musste ich mich nochmals einlesen, um zu verstehen wofür man AuthenticationProvider braucht und was der Unterschied zu einem AuthenticationManager ist. Beim erstellen vom JWT Token hatte ich ein Problem beim auslesen vom Private und Public key. Ebenfalls habe ich vergessen die Authentication im SecurityContext zu setzen. Daher konnte ich auf keine geschützten Endpunkte zugreifen. Mit der Hilfe von Google und ChatGPT konnte ich meine Probleme lösen. Zum Schluss hatte ich noch einige 500 Errors bei Fehlern vom validieren vom JWT. Diese konnte ich jedoch leicht lösen.
 
 ## Was werde ich nächstes mal machen?
-Ich werde nächstes mal mit dem /auth/me Endpunkt starten und möchte auch noch editieren und löschen fertig machen.
+Nächstes mal werde ich alle Enpunkte beendenm, die jeder eingeloggte User erreichen können sollte. Damit ich später dann endlich mit den Admin Endpunkten starten kann.
