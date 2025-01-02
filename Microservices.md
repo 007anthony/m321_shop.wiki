@@ -14,8 +14,7 @@
 - Ein Admin kann ein User anpassen
 
 ## ERD
-![ERD_User](https://github.com/user-attachments/assets/2361561b-e66c-46cd-a08a-64d6556f6d2e)
-
+![ERD_User](https://github.com/user-attachments/assets/ad84fed3-8531-4455-9692-908f355236f5)
 
 ## Endpoints
 ### Users
