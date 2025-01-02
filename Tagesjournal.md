@@ -20,7 +20,7 @@ Nächstes mal werde ich die erstellten Issues noch überarbeiten. Jedes Issue wi
 
 # 27.12.2024
 ## Was habe ich gemacht?
-Heut habe ich die Dokumentation der Microservices fertig gestellt. Ich habe hier dokumentiert, wie die Microservices aussehen sollten. Zu jedem Issue habe ich noch ein Issue erstellt. Ebenfalls habe ich mit der Benutzerregistrierung begonnen.
+Heut habe ich die [Dokumentation der Microservices](/007anthony/m321_shop/wiki/Microservices) fertig gestellt. Ich habe hier dokumentiert, wie die Microservices aussehen sollten. Zu jedem Issue habe ich noch ein Issue erstellt. Ebenfalls habe ich mit der Benutzerregistrierung begonnen.
 
 ## Wo hatte ich Probleme
 Ich habe beim erstellen des ERDs gemerkt, dass meine anfängliche Idee nicht ganz aufgeht. Also habe ich mithilfe von ChatGPT eine neue Idee ausgearbeitet.
