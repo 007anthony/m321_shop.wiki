@@ -36,4 +36,14 @@ Heute habe ich mich um die Authentisierung gekümmert. Nun ist es möglich über
 Beim erstellen von Security Filter hatte ich viele Probleme. Da ich nicht mehr genau wusste, wie man einen Security Filter erstellt. Ebenfalls musste ich mich nochmals einlesen, um zu verstehen wofür man AuthenticationProvider braucht und was der Unterschied zu einem AuthenticationManager ist. Beim erstellen vom JWT Token hatte ich ein Problem beim auslesen vom Private und Public key. Ebenfalls habe ich vergessen die Authentication im SecurityContext zu setzen. Daher konnte ich auf keine geschützten Endpunkte zugreifen. Mit der Hilfe von Google und ChatGPT konnte ich meine Probleme lösen. Zum Schluss hatte ich noch einige 500 Errors bei Fehlern vom validieren vom JWT. Diese konnte ich jedoch leicht lösen.
 
 ## Was werde ich nächstes mal machen?
-Nächstes mal werde ich alle Enpunkte beendenm, die jeder eingeloggte User erreichen können sollte. Damit ich später dann endlich mit den Admin Endpunkten starten kann.
+Nächstes mal werde ich alle Enpunkte beenden, die jeder eingeloggte User erreichen können sollte. Damit ich später dann endlich mit den Admin Endpunkten starten kann.
+
+# 02.01.2024
+## Was habe ich gemacht?
+Heute habe ich alle Endpunkte für das User Management beendet. Dazu gehören auch alle Admin Endpunkte. Ich habe noch Test User erstellt. Diese sollten mir beim Testen helfen. Ein Testuser ist der Admin User und der andere Testuser ist ein ganz normaler User. Um die Endpunkte zu testen habe ich Postman verwendet. Ich habe noch Validierungen für alle RequestBodies hinzugefügt. Dafür habe ich die validation Library von Spring-boot genutzt. Dazu habe ich noch den CircuitBreaker implementiert. Dieser sollte eingreifen, falls die Datenbank nicht mehr reagiert.
+
+## Wo hatte ich Probleme?
+Beim reset vom Passwort hatte ich Probleme, da ich mir nicht sicher war, was ich genau gebraucht habe. Ich hatte ein Logik Problem. Beim zurücksetzen des Passworts musste man das alte Passwort eingeben. Jedoch weiss man dieses nicht, wenn man das Passwort zurücksetzen möchte. Ich hatte auch Probleme beim Errorhandling. Ich war mir nicht sicher, welche Errors passen würden und welche Responses ich im Controller geben sollte.
+
+## Was werde ich nächstes mal machen?
+Nächstes mal werde ich mit der Produktverwaltung beginnen.
