@@ -21,8 +21,19 @@ Nächstes mal werde ich die erstellten Issues noch überarbeiten. Jedes Issue wi
 # 27.12.2024
 ## Was habe ich gemacht?
 Heut habe ich die Dokumentation der Microservices fertig gestellt. Ich habe hier dokumentiert, wie die Microservices aussehen sollten. Zu jedem Issue habe ich noch ein Issue erstellt. Ebenfalls habe ich mit der Benutzerregistrierung begonnen.
+
 ## Wo hatte ich Probleme
 Ich habe beim erstellen des ERDs gemerkt, dass meine anfängliche Idee nicht ganz aufgeht. Also habe ich mithilfe von ChatGPT eine neue Idee ausgearbeitet.
 
 ## Was werde ich nächstes mal machen?
 Nächstes mal möchte ich weiter mit dem Usermanagement machen
+
+# 01.01.2024
+## Was habe ich gemacht?
+Heute habe ich mich um die Authentisierung gekümmert. Nun ist es möglich über ein JWT Token über den Usermanager erstellen zu lassen und diesen auch validieren zu lassen. Für die Validierung haben ich ein Security Filter erstellt.
+
+## Wo hatte ich Probleme
+Beim erstellen von Security Filter hatte ich viele Probleme. Da ich nicht mehr genau wusste, wie man einen Security Filter erstellt. Ebenfalls musste ich mich nochmals einlesen, um zu verstehen wofür man AuthenticationProvider braucht und was der Unterschied zu einem AuthenticationManager ist. Beim erstellen vom JWT Token hatte ich ein Problem beim auslesen vom Private und Public key. Ebenfalls habe ich vergessen die Authentication im SecurityContext zu setzen. Daher konnte ich auf keine geschützten Endpunkte zugreifen. Mit der Hilfe von Google und ChatGPT konnte ich meine Probleme lösen. Zum Schluss hatte ich noch einige 500 Errors bei Fehlern vom validieren vom JWT. Diese konnte ich jedoch leicht lösen.
+
+## Was werde ich nächstes mal machen?
+Ich werde nächstes mal mit dem /auth/me Endpunkt starten und möchte auch noch editieren und löschen fertig machen.
