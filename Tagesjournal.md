@@ -47,3 +47,13 @@ Beim reset vom Passwort hatte ich Probleme, da ich mir nicht sicher war, was ich
 
 ## Was werde ich nächstes mal machen?
 Nächstes mal werde ich mit der Produktverwaltung beginnen.
+
+# 05.01.2025
+## Was habe ich gemacht?
+Heute habe ich leider nciht so viel geschafft, was ich mir vorgenommen hatte. Ich habe heute der User Management "dockerisiert". Mit dem Product Management konnte ich leider nicht beginnen.
+
+## Wo hatte ich Probleme?
+Meine Probleme lagen darin, dass ich nicht genau wusste, wie ich den Parent für den Shop in den Docker Container kriege. Ich hatte die ganze Zeit Probleme, dass das Artefakt nicht gefunden werden kann. Da es lokal gebuildet wurde und der Container das lokale Repo nicht kennt. Ich habe es versucht zu lösen, in dem ich das Maven Artefakt auf Github hochlade und dieses dann runterziehe. Da ich dies noch nie zuvor gemacht habe, brauchte ich ein bisschen, bis ich alles einrichten konnte. Vorallem mit dem einrichten der User Settings brauchte ich Zeit. Als das Artefakt oben war, ist mir aufgefallen, dass es in Github Package Registry keine Möglichkeit gibt, dass ich ein Artefakt anonym herunterziehe. Ich musste mich also einloggen. Ich fand dies jedoch nervig. Also habe ich versucht beim builden vom Image direkt das POM des Parents auch in das Image zu schieben. Ich konnte aber nichts ausserhalb vom Build Kontext holen. Ich habe aber rausgefunden, wie ich dies umgehe. So konnte ich nun das Docker file erstellen. Da ich Docker secrets verwende musste ich nun noch ein Skript schreiben, dass die Werte aus dem Secrets File nimmt.
+
+## Was mache ich das nächste mal?
+Nächstes mal möchte ich die Produktverwaltung machen. Also ganz sicher alle nicht Admin funktionen und das einloggen.
