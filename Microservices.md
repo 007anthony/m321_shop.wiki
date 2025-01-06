@@ -46,7 +46,7 @@
 - Ein Admin kann ein Produkt löschen
 
 ## ERD
-![ERD_Produktverwaltung](https://github.com/user-attachments/assets/f3856e00-d32f-40c4-bf34-dae4505b6782)
+![ERD_Produktverwaltung](https://github.com/user-attachments/assets/76fd2776-f484-425f-9b30-457632460795)
 
 ## Endpoints
 - GET /products?q={searchTerm}&category={Category}
