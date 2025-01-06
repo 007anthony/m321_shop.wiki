@@ -57,3 +57,13 @@ Meine Probleme lagen darin, dass ich nicht genau wusste, wie ich den Parent für
 
 ## Was mache ich das nächste mal?
 Nächstes mal möchte ich die Produktverwaltung machen. Also ganz sicher alle nicht Admin funktionen und das einloggen.
+
+# 06.01.2025
+## Was habe ich heute gemacht?
+Heute habe ich mit dem Produktmanager begonnen. Ich habe fast alle Besucher Endpunkte fertig gestellt. Das einzige, dass noch fehlt ist der Bilder Endpunkt.
+
+## Wo hatte ich Probleme?
+Mit dem Filtern beim ersten Endpunkt hatte ich noch Probeleme, da ich dies noch nie in Hibernate gemacht habe. Ich habe es mit Specifications gelöst. Hiermit kann ich komplexere Abfragen machen, als die die ich mit den Methoden erstellen kann. Die Fiter zu schreiben fand ich sehr schwer. Ich musste immer wieder nachschauen. Obwohl ich es geschafft habe, die Filter zu erstellen, die ich brauche, kenne ich mich bis jetzt noch nicht mit den Specifications aus. Ich habe noch nicht ganz den Überblick, was damit gemacht werden kann, da ich bloss die Filter Funktion genutzt habe und die Filter waren ziemlich einfache Filter.
+
+## Was mache ich das nächste mal?
+Nächstes mal werde ich die Admin Endpunkte erstellen, damit ich endlich Produkte im Webservice mutieren kann. Ebenfalls werde ich das Login System mit JWT Tokens erstellen, damit ich den Endpunkt nur für Admins erreichbar machen kann.
