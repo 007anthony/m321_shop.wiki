@@ -60,7 +60,7 @@ Nächstes mal möchte ich die Produktverwaltung machen. Also ganz sicher alle ni
 
 # 06.01.2025
 ## Was habe ich heute gemacht?
-Heute habe ich mit dem Produktmanager begonnen. Ich habe fast alle Besucher Endpunkte fertig gestellt. Das einzige, dass noch fehlt ist der Bilder Endpunkt.
+Heute habe ich mit dem Produktmanager begonnen. Ich habe fast alle Besucher Endpunkte fertig gestellt. Das einzige, dass noch fehlt ist der Bilder Endpunkt. Beim erstellen der Modells sind mir einige Dinge aufgefallen, die ich ändern musste. Die Änderungen habe ich zuerst gecoded und danach im Wiki angepasst.
 
 ## Wo hatte ich Probleme?
 Mit dem Filtern beim ersten Endpunkt hatte ich noch Probeleme, da ich dies noch nie in Hibernate gemacht habe. Ich habe es mit Specifications gelöst. Hiermit kann ich komplexere Abfragen machen, als die die ich mit den Methoden erstellen kann. Die Fiter zu schreiben fand ich sehr schwer. Ich musste immer wieder nachschauen. Obwohl ich es geschafft habe, die Filter zu erstellen, die ich brauche, kenne ich mich bis jetzt noch nicht mit den Specifications aus. Ich habe noch nicht ganz den Überblick, was damit gemacht werden kann, da ich bloss die Filter Funktion genutzt habe und die Filter waren ziemlich einfache Filter.
