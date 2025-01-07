@@ -67,3 +67,13 @@ Mit dem Filtern beim ersten Endpunkt hatte ich noch Probeleme, da ich dies noch 
 
 ## Was mache ich das nächste mal?
 Nächstes mal werde ich die Admin Endpunkte erstellen, damit ich endlich Produkte im Webservice mutieren kann. Ebenfalls werde ich das Login System mit JWT Tokens erstellen, damit ich den Endpunkt nur für Admins erreichbar machen kann.
+
+# 07.01.2025
+## Was habe ich gemacht?
+Heute habe ich den Endpunkt erstellt, um ein Bild vom Server zu holen. Man kann eine ID angeben und das Bild wird mithilfe des Filenames der in der Datenbank gespeichert ist aus dem Filesystem geladen und zurückgegeben. Danach habe ich mit der JWT authentisierung auf der Produktverwaltung begonnen.
+
+## Wo hatte ich Probleme?
+Beim holen des Bildes hatte ich keine grossen Probleme. Das einzige, dass einbisschen Probleme gemacht hat, war der Pfad zum File. Ich wollte, dass man den Pfad auch konfigurieren kann. Dies sollte beim Dockerisieren später helfen. Jedoch wollte es mit dem @Value nicht auf anhieb funktionieren. Das Problem war, dass ich hatte am Anfang des Strings ein Leerzeichen drin, dadurch hat es das File nicht gefunden. Mithilfe des Debuggers konnte ich das Problem erkennen und beheben. Bei der Authentisierung hatte ich gröbere Probleme. Besser gesagt ein gröberes Problem. Dieses konnte ich bis jetzt nicht beheben. der Feign Client kann den Host nicht finden. Es gibt irgendein Problem mit dem Load balancer. Ich nehme an, dass ich etwas falsch konfiguriert habe.
+
+## Was mache ich das nächste mal?
+Nächstes mal möchte ich die Authentisierung zum laufen bringen und die Produktverwaltung abschliessen. Falls es reicht, um fertig zu werden. Werde ich auch ein Docker image von diesem Service erstellen
