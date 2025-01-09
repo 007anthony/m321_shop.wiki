@@ -55,12 +55,17 @@
 
 ## Endpoints
 - GET /products?q={searchTerm}&category={Category}
-- GET /products/{id}
-- GET /pictures/{id}
-- POST /admin/products
-- PUT /admin/products/{id}
-- DELETE /admin/products/{id}
+- GET /products/{id
+- POST /products
+- PUT /products/{id}
+- DELETE /products/{id}
 - GET /categories
+- POST /categories
+- PUT /categories/{id}
+- DELETE /categories/{id}
+- GET /pictures/{id}
+- POST /pictures/{id}
+- DELETE /pictures/{id}
 
 # Warenkorb
 ## User Stories
