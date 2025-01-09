@@ -77,3 +77,13 @@ Beim holen des Bildes hatte ich keine grossen Probleme. Das einzige, dass einbis
 
 ## Was mache ich das nächste mal?
 Nächstes mal möchte ich die Authentisierung zum laufen bringen und die Produktverwaltung abschliessen. Falls es reicht, um fertig zu werden. Werde ich auch ein Docker image von diesem Service erstellen
+
+# 09.01.2025
+## Was habe ich gemacht?
+Heute konnte ich die Authentisierung des Produktverwaltungsservice beenden. Ich konnte die Produktverwaltung heute auch abschliessen. Ich werde wahrscheinlich noch die Überprüfung des JWTs direkt auf der Produktverwaltung machen, anstelle auf dem Usermanager. Ich habe mir dieses ToDo aufgeschrieben. Jedoch mach ich dies nur, wenn ich am Schluss noch Zeit habe. Ich bin heute ziemlich schnell voran gekommen.
+
+## Wo hatte ich Probleme?
+Heute hatte ich eher kleinere Fehler. Ich habe zum Beispiel einmal die Endpunkte vom Admin Controller in die anderen Controller hinzugefügt, da es nur anstrengender war, einen einzelnen Controller für die Admin Funktionalitäten zu nutzen. Dabei habe ich vergessen die URL des Endpunktes anzupassen. Daher konnte ich nicht darauf zugreifen. Dieser Fehler konnte jedoch schnell behoben werden. Ebenfalls habe ich die Condition in einem  if-statement falsch gemacht und konnte bekam daher nicht das erwartete Ergebnis zurück.
+
+## Was mache ich das nächste mal?
+Nächstes mal werde ich den Warenkorb fertig machen. Beim Warenkorb werde ich die Implementierung für die JWT verifizierung auf dem Service direkt testen, um zu schauen, was besser ist. Ebenfalls werde ich den API Gateway schreiben. Dort möchte ich ein Endpunkt hinzufügen mit dem ich ein Bild als ein Form hinzufügen kann. Ebenfalls sollte die Löschmeldung ausgeführt vom Kafka von irgendeinem Service ausgeführt werden.
