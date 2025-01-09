@@ -44,6 +44,11 @@
 - Ein Admin kann ein Produkt erstellen
 - Ein Admin kann ein Produkt bearbeiten
 - Ein Admin kann ein Produkt löschen
+- Ein Admin kann eine Kategorie erstellen
+- Ein Admin kann eine Kategorie editieren
+- Ein Admin kann eine Kategorie löschen
+- Ein Admin kann ein Bildobjekt erstellen
+- Ein Admin kann ein Bildobjekt löschen
 
 ## ERD
 ![ERD_Produktverwaltung](https://github.com/user-attachments/assets/76fd2776-f484-425f-9b30-457632460795)
