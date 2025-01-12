@@ -87,3 +87,12 @@ Heute hatte ich eher kleinere Fehler. Ich habe zum Beispiel einmal die Endpunkte
 
 ## Was mache ich das nächste mal?
 Nächstes mal werde ich den Warenkorb fertig machen. Beim Warenkorb werde ich die Implementierung für die JWT verifizierung auf dem Service direkt testen, um zu schauen, was besser ist. Ebenfalls werde ich den API Gateway schreiben. Dort möchte ich ein Endpunkt hinzufügen mit dem ich ein Bild als ein Form hinzufügen kann. Ebenfalls sollte die Löschmeldung ausgeführt vom Kafka von irgendeinem Service ausgeführt werden.
+
+# 12.01.2025
+## Was habe ich gemacht?
+Heute habe ich den Warenkorb Service gemacht. Ich habe alle Endpunkte, die man braucht, um einen Warenkorb zu verwalten implementiert. Ebenfalls habe ich ein Core Projekt erstellt. Dieses Projekt beinhaltet die ganze JWT Authentisierung. Diese kann ich nun auf jedem Service verwenden.
+
+## Wo hatte ich Probleme?
+Um die JWT Authentisierung auszulagern musste ich den Key an einen Ort verschieben auf den alle Services zugreifen können. Als ich das gemacht habe, hatte ich das Problem, dass das ConfigurationProperty Bean nicht erstellt werden konnte, da die Keys nicht im Classpath waren. Daher kannte die Java Applikation den Path nicht und konnte das Path Objekt nicht erstellen. Dieses Problem konnte ich lösen, indem ich im KeyModel das location Property zu String geändert haben und das Path Objekt manuell im Java Code erstellt habe. Nun konnte ich ein Absoluten Pfad zum Key angeben und es lädt es kann es vom Filesystem laden.
+
+## Was mache ich das nächste mal. Nächstes mal möchte ich mit dem Frontend beginnen. Ich werde die React App erstellen und den Router implementieren. Ebenfalls werde ich die ersten Seiten implementieren.
