@@ -80,7 +80,7 @@
 ![ERD_Warenkorb](https://github.com/user-attachments/assets/a28ebc51-8730-4db8-9af2-78fddddbdf07)
 
 ## Endpoints
-- GET /cart/items
+- GET /cart
 - POST /cart/items
 - DELETE /cart/items/{id}
 - POST /cart
