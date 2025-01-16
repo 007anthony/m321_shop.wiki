@@ -97,3 +97,14 @@ Um die JWT Authentisierung auszulagern musste ich den Key an einen Ort verschieb
 
 ## Was mache ich das nächste mal?
 Nächstes mal möchte ich mit dem Frontend beginnen. Ich werde die React App erstellen und den Router implementieren. Ebenfalls werde ich die ersten Seiten implementieren. Voraussichtlich werde ich die Daten hardcoden, da ich das API-Gateway noch nicht gemacht habe.
+
+# 16.01.2025
+
+## Was habe ich gemacht?
+Heute habe ich am Frontend gearbeitet und habe gleichzeitig den API-Gateway erstellt. Dieser sollte dem Frontend die Möglichkeit bieten, Requests auf die Services zu machen. Da die Services Random Ports haben, habe ich den Eureka Server genutzt, um die Services abzufragen.
+
+## Wo hatte ich noch Probleme?
+Ich hatte Probleme damit den API-Gateway zu erstellen. Als ich den erstellt habe, hatte ich ein CORS Problem. Es hat lange gedauert, um herauszufinden an was dieses Problem liegt. Das Problem war, der Preflight Request, der die CORS-Headers nicht hatte. Ein Preflight Request, ist ein Request, der vom Browser über die OPTIONS Methode gemacht wird, um zu überprüfen, ob dei abgefragte Resource sicher ist. Dieser wurde nicht automatisch richtig gehandelt. Der API-Gateway gab ein 404 Error zurück. Ich habe das Problem gelöst, indem ich eine Route für die Options Routes erstellt habe. Nun funktioniert es auch.
+
+## Was mache ich das nächste mal
+Nächstes mal werde ich das ganze Frontend beenden. Wenn ich noch Zeit habe, werde ich das styling noch anpassen. Ebenfalls möchte ich morgen die Dokumentation der Architektur und der Microservices anpassen.
