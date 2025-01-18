@@ -108,3 +108,13 @@ Ich hatte Probleme damit den API-Gateway zu erstellen. Als ich den erstellt habe
 
 ## Was mache ich das nächste mal
 Nächstes mal werde ich das ganze Frontend beenden. Wenn ich noch Zeit habe, werde ich das styling noch anpassen. Ebenfalls möchte ich morgen die Dokumentation der Architektur und der Microservices anpassen.
+
+# 18.01.2025
+## Was habe ich gemacht?
+Heute habe ich weiter am Frontend gearbeitet. Ich habe die Authetisierung beendet und habe ebenfalls den Warenkorb hinzugefügt. Ebenfalls habe ich React Contexts hinzugefügt. Diese habe ich hinzugefügt, damit ich einheitliche States habe, die ich verändern kann und sich diese auf alle Webseiten auslöst.
+
+## Wo hatte ich Probleme?
+Heute hatte ich nicht wirklich grosse Probleme. Ich wusste nicht, wie man ein Context erstellt. Also musste ich einbisschen Recherchieren. Es ging jedoch schnell bis ich dies zum laufen gebracht habe. Ebenfalls hatte ich ein Bug mit dem Token. Diesen konnte ich aber auch schnell lösen
+
+## Was mache ich das nächste mal?
+Morgen ist der Abgabe Termin. Als werde ich morgen das ganze Projekt beenden. Ebenfalls muss ich die Dokumentation noch ergänzen.
