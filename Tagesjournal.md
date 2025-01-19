@@ -118,3 +118,13 @@ Heute hatte ich nicht wirklich grosse Probleme. Ich wusste nicht, wie man ein Co
 
 ## Was mache ich das nächste mal?
 Morgen ist der Abgabe Termin. Als werde ich morgen das ganze Projekt beenden. Ebenfalls muss ich die Dokumentation noch ergänzen.
+
+# 19.01.2025
+## Was habe ich gemacht?
+Heute wollte ich die Applikation fertig stellen. Leider wurde ich nicht ganz fertig. Ich habe einen Endpunkt erstellt mit dem ich mithilfe eines multipart-forms ein Bild in das Filesystem speichere. Ebenfalls habe ich mit dem Kafka-Consumer für das Löschen des Files begonnen.
+
+## Wo hatte ich Probleme?
+Mein grösstes Problem heute war vermutlich die Zeit. Ich konnte den Kafka-Consumer zum Beispiel nicht fertig stellen. Der Code wäre da, jedoch hatte ich ein Problem, dass ich in dieser wenigen Zeit, die mir noch geblieben ist, nicht beheben konnte. Ebenfalls konnte ich das Formular im Frontend für die Erstellung von Produkten nicht machen. Stand heute muss man das Formular im Postman aufrufen.
+
+## Was mache ich das nächste mal?
+Das Projekt ist soweit abgeschlossen. Das einzige, dass ich noch machen werde, ist ein sauberes Docker-compose File zu erstellen. Denn auf dem jetzigen Stand funktionieren die Microservices nicht richtig. Ebenfalls werde ich den Kafka-Consumer auf einem separaten Branch pushen, damit dieser nichts kaputt macht.
